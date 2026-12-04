@@ -113,16 +113,6 @@ Linear SVM achieved strong performance, particularly for coarse-grained classifi
 
 The findings highlight the importance of class distribution, feature representation, and evaluation metrics in NLP classification tasks.
 
-## 📁 Project Structure
-
-```text
-Coarse-vs-Fine-Grained-Question-Classification/
-│
-├── trec_nlp.ipynb
-└── README.md
-```
-
-
 
 ## 👨‍💻 Author
 Prakhar Gupta 
